@@ -1,0 +1,34 @@
+name: Benchmark submission
+description: A benchmark and its scores, typed, linked or as a screenshot
+title: "Benchmark submission: "
+labels: ["benchmark"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Benchmark name
+      placeholder: My Puzzle Bench v2
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: Paper, repo or results page. A results page alone is enough; its table is read automatically.
+      placeholder: https://
+  - type: textarea
+    id: what
+    attributes:
+      label: What it measures
+      placeholder: 200 logic puzzles, percent solved, private test set
+  - type: textarea
+    id: scores
+    attributes:
+      label: Scores
+      description: One model per line, e.g. "Claude Fable 5.2 - 71%". Leave empty if you give a link or screenshot.
+      render: text
+  - type: textarea
+    id: shot
+    attributes:
+      label: Screenshot
+      description: Drag in a screenshot of the results table.
